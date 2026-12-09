@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="297mm"
+     height="210mm"
+     viewBox="0 0 842 595">
+
+  <title>Hurtip Learning - Certificado de Reconhecimento</title>
+
+  <defs>
+    <pattern id="grid"
+             width="32"
+             height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32"
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.025"/>
+    </pattern>
+
+    <linearGradient id="silver"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2f1ff"/>
+      <stop offset="35%" stop-color="#65758b"/>
+      <stop offset="65%" stop-color="#dce8f7"/>
+      <stop offset="100%" stop-color="#8799b2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="842" height="595" fill="#111419"/>
+  <rect width="842" height="595" fill="url(#grid)"/>
+
+  <rect x="22" y="22"
+        width="798" height="551"
+        fill="none" stroke="#4c5664"/>
+
+  <path d="M22 75V22H75
+           M767 22H820V75
+           M22 520V573H75
+           M767 573H820V520"
+        fill="none"
+        stroke="#c3cbd6"
+        stroke-width="2"/>
+
+  <g font-family="DejaVu Sans, sans-serif">
+
+    <text x="56" y="72"
+          font-size="29"
+          font-weight="bold"
+          letter-spacing="5"
+          fill="#f4f4f5">HURTIP</text>
+
+    <text x="57" y="94"
+          font-size="11"
+          letter-spacing="4"
+          fill="#929ba9">LEARNING</text>
+
+    <text x="786" y="72"
+          text-anchor="end"
+          font-size="11"
+          letter-spacing="2"
+          fill="#b5c4d4">RECONHECIMENTO</text>
+
+    <path d="M56 116H786" stroke="#363c45"/>
+
+    <g text-anchor="middle">
+
+      <text x="421" y="158"
+            font-size="12"
+            letter-spacing="3"
+            fill="#a9b6c8">CONHECIMENTO COLOCADO EM PRÁTICA</text>
+
+      <text x="421" y="201"
+            font-size="34"
+            font-weight="bold"
+            fill="#f4f4f5">Certificado de Reconhecimento</text>
+
+      <text x="421" y="242"
+            font-size="14"
+            fill="#9ca8b9">Concedido a</text>
+
+      <text x="421" y="288"
+            font-size="{{NAME_FONT_SIZE}}"
+            font-weight="bold"
+            fill="#f4f4f5">{{NAME}}</text>
+
+      <text x="421" y="315"
+            font-size="14"
+            fill="#929ba9">{{USERNAME}}</text>
+
+      <text x="421" y="353"
+            font-size="15"
+            fill="#c9cdd4">Pela aplicação prática do conhecimento adquirido</text>
+
+      <text x="421" y="377"
+            font-size="15"
+            fill="#c9cdd4">e pelo desenvolvimento de uma contribuição funcional.</text>
+
+    </g>
+
+    <path d="M421 401L454 419V454L421 473L388 454V419Z"
+          fill="url(#silver)"
+          stroke="#d5dfed"/>
+
+    <path d="M421 411L444 425V448L421 463L398 448V425Z"
+          fill="#252d38"
+          stroke="#aebed1"/>
+
+    <path d="M408 437L417 446L434 428"
+          fill="none"
+          stroke="#dbe7f4"
+          stroke-width="4"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <text x="421" y="495"
+          text-anchor="middle"
+          font-size="10"
+          letter-spacing="3"
+          fill="#aebed1">PRATA</text>
+
+    <text x="56" y="455"
+          font-size="10"
+          letter-spacing="1"
+          fill="#929ba9">IDENTIFICADOR ÚNICO</text>
+
+    <text x="56" y="476"
+          font-size="14"
+          font-weight="bold"
+          fill="#e5e7eb">{{RECOGNITION_ID}}</text>
+
+    <text x="56" y="500"
+          font-size="12"
+          fill="#929ba9">Emissão: {{ISSUED_AT}}</text>
+
+    <g transform="translate(722 428)">
+      {{QR_CODE}}
+    </g>
+
+    <text x="754" y="509"
+          text-anchor="middle"
+          font-size="9"
+          fill="#929ba9">VERIFICAR</text>
+
+    <path d="M56 526H786" stroke="#363c45"/>
+
+    <text x="421" y="555"
+          text-anchor="middle"
+          font-size="12"
+          letter-spacing="1"
+          fill="#a9b3c2">A Hurtip é do povo. De pessoas, para pessoas.</text>
+
+  </g>
+</svg>

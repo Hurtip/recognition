@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hurtip Recognition Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "recognitions"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "recognitions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recognition"
+      }
+    }
+  },
+  "$defs": {
+    "recognition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recognition_id",
+        "model",
+        "name",
+        "github_username",
+        "github_user_id",
+        "issued_at",
+        "approved_by",
+        "evidence",
+        "status",
+        "integrity"
+      ],
+      "properties": {
+        "recognition_id": {
+          "type": "string",
+          "pattern": "^HTP-[A-Z0-9-]{1,50}$"
+        },
+        "model": {
+          "enum": [
+            "learning-silver",
+            "legacy-silver",
+            "legacy-gold",
+            "legacy-diamond",
+            "genesis"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150
+        },
+        "github_username": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$"
+        },
+        "github_user_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "issued_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "approved_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://github\\.com/"
+          }
+        },
+        "status": {
+          "enum": [
+            "active",
+            "revoked"
+          ]
+        },
+        "revocation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "revoked_at",
+            "reason",
+            "approved_by"
+          ],
+          "properties": {
+            "revoked_at": {
+              "type": "string",
+              "format": "date"
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1
+            },
+            "approved_by": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "integrity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "algorithm",
+            "files"
+          ],
+          "properties": {
+            "algorithm": {
+              "const": "sha256"
+            },
+            "files": {
+              "type": "object",
+              "minProperties": 3,
+              "maxProperties": 5,
+              "propertyNames": {
+                "pattern": "^[A-Za-z0-9_-]+\\.(pdf|png)$"
+              },
+              "additionalProperties": {
+                "$ref": "#/$defs/file_integrity"
+              }
+            }
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "status": {
+            "const": "revoked"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "revocation"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "revocation"
+          ]
+        }
+      }
+    },
+    "file_integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sha256",
+        "size_bytes"
+      ],
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  }
+}

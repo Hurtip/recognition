@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="297mm"
+     height="210mm"
+     viewBox="0 0 720 510"
+     font-family="DejaVu Sans">
+
+  <title>Legado Hurtip - Diamante - Verso</title>
+
+  <defs>
+    <radialGradient id="background">
+      <stop offset="0%" stop-color="#192c40"/>
+      <stop offset="100%" stop-color="#080c13"/>
+    </radialGradient>
+
+    <linearGradient id="metal">
+      <stop offset="0%" stop-color="#467da6"/>
+      <stop offset="50%" stop-color="#f2fcff"/>
+      <stop offset="100%" stop-color="#b9e6ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="510"
+        fill="url(#background)"/>
+
+  <rect x="16" y="16"
+        width="688" height="478"
+        fill="none"
+        stroke="#58748e"/>
+
+  <path d="M16 55V16H55
+           M665 16H704V55
+           M16 455V494H55
+           M665 494H704V455"
+        fill="none"
+        stroke="url(#metal)"
+        stroke-width="2"/>
+
+  <text x="360" y="48"
+        text-anchor="middle"
+        font-size="13"
+        letter-spacing="8"
+        fill="#b9e6ff">HURTIP</text>
+
+  <path d="M360 65L374 76L360 95L346 76Z"
+        fill="url(#metal)"
+        stroke="#e1f5ff"/>
+
+  <text x="360" y="126"
+        text-anchor="middle"
+        font-size="29"
+        font-weight="bold"
+        fill="url(#metal)">A história por trás do legado</text>
+
+  <path d="M48 145H672"
+        stroke="#58748e"/>
+
+  <text x="48" y="181"
+        font-size="10"
+        letter-spacing="3"
+        fill="#b9e6ff">MOTIVO DA HOMENAGEM</text>
+
+  <g font-size="14" fill="#d9e5ef">
+    <text x="48" y="208">{{HISTORY_LINE_1}}</text>
+    <text x="48" y="231">{{HISTORY_LINE_2}}</text>
+    <text x="48" y="254">{{HISTORY_LINE_3}}</text>
+    <text x="48" y="277">{{HISTORY_LINE_4}}</text>
+  </g>
+
+  <text x="48" y="316"
+        font-size="10"
+        letter-spacing="3"
+        fill="#b9e6ff">CONTRIBUIÇÃO RECONHECIDA</text>
+
+  <text x="48" y="343"
+        font-size="13"
+        fill="#d9e5ef">{{CONTRIBUTION}}</text>
+
+  <path d="M48 377H672"
+        stroke="#58748e"/>
+
+  <text x="48" y="400"
+        font-size="9"
+        letter-spacing="2"
+        fill="#b9e6ff">REGISTRO HISTÓRICO</text>
+
+  <text x="48" y="422"
+        font-size="12"
+        fill="#f2fcff">{{RECOGNITION_ID}}</text>
+
+  <text x="48" y="443"
+        font-size="10"
+        fill="#b9e6ff">Responsável: {{APPROVED_BY}}</text>
+
+  <text x="48" y="457"
+        font-size="10"
+        fill="#b9e6ff">{{ISSUED_AT}}</text>
+
+  <g transform="translate(612 389)">
+    {{QR_CODE}}
+  </g>
+
+  <text x="642" y="462"
+        text-anchor="middle"
+        font-size="7"
+        fill="#b9e6ff">VERIFICAR</text>
+
+  <text x="360" y="478"
+        text-anchor="middle"
+        font-size="11"
+        font-style="italic"
+        fill="#b9e6ff">Sua contribuição faz parte da nossa história.</text>
+
+</svg>

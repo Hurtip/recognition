@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="297mm"
+     height="210mm"
+     viewBox="0 0 720 510"
+     font-family="DejaVu Sans">
+
+  <title>Legado Hurtip - OURO</title>
+
+  <defs>
+    <radialGradient id="background">
+      <stop offset="0%"
+            stop-color="#302719"/>
+      <stop offset="100%"
+            stop-color="#080c13"/>
+    </radialGradient>
+
+    <linearGradient id="metal"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94702e"/>
+      <stop offset="35%" stop-color="#fff0b4"/>
+      <stop offset="65%" stop-color="#94702e"/>
+      <stop offset="100%" stop-color="#e5c36d"/>
+    </linearGradient>
+
+    <pattern id="texture"
+             width="24" height="24"
+             patternUnits="userSpaceOnUse"
+             patternTransform="rotate(45)">
+      <path d="M0 0V24"
+            stroke="#e5c36d"
+            stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="720" height="510"
+        fill="url(#background)"/>
+
+  <rect width="720" height="510"
+        fill="url(#texture)"/>
+
+  <rect x="16" y="16"
+        width="688" height="478"
+        fill="none"
+        stroke="#94702e"/>
+
+  <path d="M16 55V16H55
+           M665 16H704V55
+           M16 455V494H55
+           M665 494H704V455"
+        fill="none"
+        stroke="url(#metal)"
+        stroke-width="2"/>
+
+  <text x="360" y="48"
+        text-anchor="middle"
+        font-size="13"
+        letter-spacing="8"
+        fill="#e5c36d">HURTIP</text>
+
+  <g transform="translate(360 120)">
+    <circle r="62"
+            fill="none"
+            stroke="#94702e"/>
+
+    <circle r="55"
+            fill="none"
+            stroke="#e5c36d"
+            stroke-dasharray="1 5"/>
+
+    
+    <path d="M0 -46L40 -23V23L0 46L-40 23V-23Z"
+          fill="url(#metal)"
+          stroke="#ffffff"
+          stroke-opacity="0.6"/>
+
+    <path d="M0 -36L31 -18V18L0 36L-31 18V-18Z"
+          fill="#141a22"
+          stroke="url(#metal)"/>
+
+    <text x="0" y="17"
+          text-anchor="middle"
+          font-size="46"
+          font-weight="bold"
+          fill="url(#metal)">H</text>
+    
+  </g>
+
+  <text x="360" y="205"
+        text-anchor="middle"
+        font-size="38"
+        font-weight="bold"
+        letter-spacing="6"
+        fill="url(#metal)">LEGADO</text>
+
+  <text x="360" y="229"
+        text-anchor="middle"
+        font-size="10"
+        letter-spacing="6"
+        fill="#e5c36d">DISTINÇÃO OURO</text>
+
+  <path d="M180 246H540"
+        stroke="#94702e"/>
+
+  <path d="M360 242L364 246L360 250L356 246Z"
+        fill="#e5c36d"/>
+
+  <text x="360" y="274"
+        text-anchor="middle"
+        font-size="12"
+        fill="#b8c0cc">A Hurtip homenageia</text>
+
+  <text x="360" y="312"
+        text-anchor="middle"
+        font-size="{{NAME_FONT_SIZE}}"
+        font-weight="bold"
+        fill="#f3f5f8">{{NAME}}</text>
+
+  <text x="360" y="333"
+        text-anchor="middle"
+        font-size="12"
+        fill="#e5c36d">{{USERNAME}}</text>
+
+  <text x="360" y="361"
+        text-anchor="middle"
+        font-size="13"
+        fill="#d9dfe7">{{TRIBUTE_LINE_1}}</text>
+
+  <text x="360" y="379"
+        text-anchor="middle"
+        font-size="13"
+        fill="#d9dfe7">{{TRIBUTE_LINE_2}}</text>
+
+  <text x="360" y="408"
+        text-anchor="middle"
+        font-size="11"
+        font-style="italic"
+        fill="#e5c36d">Sua contribuição faz parte da nossa história.</text>
+
+  <path d="M48 426H672"
+        stroke="#94702e"/>
+
+  <text x="48" y="443"
+        font-size="8"
+        letter-spacing="2"
+        fill="#e5c36d">REGISTRO OFICIAL</text>
+
+  <text x="48" y="458"
+        font-size="11"
+        fill="#edf0f5">{{RECOGNITION_ID}}</text>
+
+  <text x="48" y="472"
+        font-size="9"
+        fill="#e5c36d">{{ISSUED_AT}}</text>
+
+  <text x="360" y="447"
+        text-anchor="middle"
+        font-size="8"
+        letter-spacing="2"
+        fill="#e5c36d">CONCEDIDO PELA ORGANIZAÇÃO</text>
+
+  <text x="360" y="465"
+        text-anchor="middle"
+        font-size="15"
+        font-weight="bold"
+        letter-spacing="5"
+        fill="url(#metal)">HURTIP</text>
+
+  <g transform="translate(622 429)">
+    {{QR_CODE}}
+  </g>
+
+  <text x="647" y="488"
+        text-anchor="middle"
+        font-size="6"
+        fill="#e5c36d">VERIFICAR</text>
+
+  <text x="360" y="485"
+        text-anchor="middle"
+        font-size="7"
+        letter-spacing="1"
+        fill="#e5c36d">A HURTIP É DO POVO. DE PESSOAS, PARA PESSOAS.</text>
+
+</svg>
