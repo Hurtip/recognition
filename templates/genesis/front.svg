@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="297mm"
+     height="210mm"
+     viewBox="0 0 720 510"
+     font-family="DejaVu Sans">
+
+  <title>Hurtip Gênese - Edição única</title>
+
+  <defs>
+    <radialGradient id="background"
+                    cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#29342c"/>
+      <stop offset="100%" stop-color="#0b110e"/>
+    </radialGradient>
+
+    <linearGradient id="bronze"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a18b60"/>
+      <stop offset="35%" stop-color="#f5e9c7"/>
+      <stop offset="65%" stop-color="#b9a77b"/>
+      <stop offset="100%" stop-color="#e2d3ae"/>
+    </linearGradient>
+
+    <pattern id="grid"
+             width="18" height="18"
+             patternUnits="userSpaceOnUse">
+      <path d="M18 0H0V18"
+            fill="none"
+            stroke="#b7ad8b"
+            stroke-opacity="0.055"
+            stroke-width="0.5"/>
+    </pattern>
+
+    <g id="radial-mark">
+      <path d="M0 -171V-204"
+            stroke-width="0.7"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+
+  <rect width="720" height="510"
+        fill="url(#background)"/>
+
+  <rect x="17" y="17"
+        width="686" height="476"
+        fill="url(#grid)"
+        stroke="#857858"/>
+
+  <rect x="24" y="24"
+        width="672" height="462"
+        fill="none"
+        stroke="#857858"
+        stroke-opacity="0.35"/>
+
+  <!-- Decorative frame -->
+
+  <g fill="none" stroke="#c6b68c">
+    <path d="M17 62V17H62
+             M658 17H703V62
+             M17 448V493H62
+             M658 493H703V448"
+          stroke-width="1.4"/>
+
+    <path d="M30 48V30H48
+             M672 30H690V48
+             M30 462V480H48
+             M672 480H690V462"
+          stroke-width="0.6"/>
+  </g>
+
+  <!-- Geometric construction -->
+
+  <g transform="translate(360 234)"
+     stroke="#b7a77d"
+     fill="none"
+     opacity="0.13">
+
+    <g stroke-width="0.6">
+      <circle r="72"/>
+      <circle r="105"/>
+      <circle r="138"/>
+      <circle r="171"/>
+      <circle r="204"/>
+    </g>
+
+    <g xmlns:xlink="http://www.w3.org/1999/xlink">
+      <use xlink:href="#radial-mark"/>
+      <use xlink:href="#radial-mark" transform="rotate(15)"/>
+      <use xlink:href="#radial-mark" transform="rotate(30)"/>
+      <use xlink:href="#radial-mark" transform="rotate(45)"/>
+      <use xlink:href="#radial-mark" transform="rotate(60)"/>
+      <use xlink:href="#radial-mark" transform="rotate(75)"/>
+      <use xlink:href="#radial-mark" transform="rotate(90)"/>
+      <use xlink:href="#radial-mark" transform="rotate(105)"/>
+      <use xlink:href="#radial-mark" transform="rotate(120)"/>
+      <use xlink:href="#radial-mark" transform="rotate(135)"/>
+      <use xlink:href="#radial-mark" transform="rotate(150)"/>
+      <use xlink:href="#radial-mark" transform="rotate(165)"/>
+      <use xlink:href="#radial-mark" transform="rotate(180)"/>
+      <use xlink:href="#radial-mark" transform="rotate(195)"/>
+      <use xlink:href="#radial-mark" transform="rotate(210)"/>
+      <use xlink:href="#radial-mark" transform="rotate(225)"/>
+      <use xlink:href="#radial-mark" transform="rotate(240)"/>
+      <use xlink:href="#radial-mark" transform="rotate(255)"/>
+      <use xlink:href="#radial-mark" transform="rotate(270)"/>
+      <use xlink:href="#radial-mark" transform="rotate(285)"/>
+      <use xlink:href="#radial-mark" transform="rotate(300)"/>
+      <use xlink:href="#radial-mark" transform="rotate(315)"/>
+      <use xlink:href="#radial-mark" transform="rotate(330)"/>
+      <use xlink:href="#radial-mark" transform="rotate(345)"/>
+    </g>
+
+    <path d="M-320 0H320
+             M0 -204V204
+             M-144 -144L144 144
+             M-144 144L144 -144"
+          stroke-width="0.5"/>
+
+    <path d="M-171 -171H171V171H-171Z
+             M0 -204L204 0L0 204L-204 0Z"
+          stroke-width="0.6"/>
+  </g>
+
+  <!-- Trigonometry -->
+
+  <g transform="translate(112 225)"
+     stroke="#c3b58c"
+     fill="none"
+     opacity="0.35">
+
+    <path d="M-62 0H62M0 -48V48"
+          stroke-width="0.6"/>
+
+    <path d="M-62 0
+             C-51.67 15.18 -41.33 29 -31 29
+             S-10.33 15.18 0 0
+             S20.67 -29 31 -29
+             S51.67 -15.18 62 0"
+          stroke-width="1.1"/>
+
+    <text x="0" y="65"
+          text-anchor="middle"
+          font-family="DejaVu Serif"
+          font-style="italic"
+          font-size="12"
+          fill="#c3b58c"
+          stroke="none">f(x) = sin(x)</text>
+  </g>
+
+  <!-- Golden ratio -->
+
+  <g transform="translate(551 181)"
+     fill="none"
+     stroke="#c3b58c"
+     opacity="0.35"
+     stroke-width="0.8">
+
+    <rect width="100" height="61.8"/>
+
+    <path d="M61.8 0V61.8
+             M61.8 38.2H100
+             M76.4 38.2V61.8
+             M61.8 47.2H76.4
+             M70.8 38.2V47.2"/>
+
+    <path d="M0 61.8
+             A61.8 61.8 0 0 1 61.8 0
+             A38.2 38.2 0 0 1 100 38.2
+             A23.6 23.6 0 0 1 76.4 61.8
+             A14.6 14.6 0 0 1 61.8 47.2
+             A9 9 0 0 1 70.8 38.2
+             A5.6 5.6 0 0 1 76.4 43.8"
+          stroke-width="1.4"/>
+
+    <text x="50" y="85"
+          text-anchor="middle"
+          font-family="DejaVu Serif"
+          font-style="italic"
+          font-size="12"
+          fill="#c3b58c"
+          stroke="none">φ ≈ 1,6180339887</text>
+  </g>
+
+  <!-- Organization -->
+
+  <text x="360" y="52"
+        text-anchor="middle"
+        font-size="12"
+        letter-spacing="9"
+        fill="#d7c9a3">HURTIP</text>
+
+  <!-- Genesis emblem -->
+
+  <g transform="translate(360 115)">
+    <circle r="44"
+            fill="#18211a"
+            stroke="#8b7e5b"/>
+
+    <circle r="38"
+            fill="none"
+            stroke="#c3b38c"
+            stroke-dasharray="1 4"/>
+
+    <path d="M0 -30L26 -15V15L0 30L-26 15V-15Z"
+          fill="none"
+          stroke="url(#bronze)"
+          stroke-width="1.6"/>
+
+    <text x="0" y="16"
+          text-anchor="middle"
+          font-family="DejaVu Serif"
+          font-size="47"
+          fill="url(#bronze)">φ</text>
+  </g>
+
+  <!-- Recognition -->
+
+  <text x="364" y="195"
+        text-anchor="middle"
+        font-family="DejaVu Serif"
+        font-size="47"
+        letter-spacing="10"
+        fill="url(#bronze)">GÊNESE</text>
+
+  <text x="360" y="219"
+        text-anchor="middle"
+        font-size="8"
+        letter-spacing="3.5"
+        fill="#c9bc95">O INÍCIO DE UMA HISTÓRIA COLETIVA</text>
+
+  <path d="M270 237H450"
+        stroke="#a99b75"
+        stroke-width="0.7"/>
+
+  <path d="M360 234L363 237L360 240L357 237Z"
+        fill="#d8caa3"/>
+
+  <text x="360" y="265"
+        text-anchor="middle"
+        font-size="11"
+        fill="#b8b9a9">A Hurtip reconhece</text>
+
+  <text x="360" y="315"
+        text-anchor="middle"
+        font-family="DejaVu Serif"
+        font-size="{{NAME_FONT_SIZE}}"
+        fill="#f1efe5">{{NAME}}</text>
+
+  <text x="360" y="338"
+        text-anchor="middle"
+        font-size="11"
+        letter-spacing="2"
+        fill="#c9bc95">{{USERNAME}}</text>
+
+  <text x="360" y="368"
+        text-anchor="middle"
+        font-size="13"
+        fill="#e0e0d5">Pela primeira contribuição externa da Hurtip,</text>
+
+  <text x="360" y="387"
+        text-anchor="middle"
+        font-size="13"
+        fill="#e0e0d5">ampliando suas possibilidades por meio da matemática.</text>
+
+  <!-- Historical record -->
+
+  <path d="M48 411H672"
+        stroke="#857858"
+        stroke-width="0.7"/>
+
+  <text x="48" y="431"
+        font-size="8"
+        letter-spacing="1.6"
+        fill="#c9bc95">MARCO HISTÓRICO</text>
+
+  <text x="48" y="449"
+        font-size="11"
+        fill="#e4d8ae">{{CONTRIBUTION_DATE}}</text>
+
+  <text x="48" y="463"
+        font-size="9"
+        fill="#c9bc95">{{RECOGNITION_ID}} · PR #8</text>
+
+  <text x="48" y="477"
+        font-size="8"
+        fill="#c9bc95">Emissão: {{ISSUED_AT}}</text>
+
+  <text x="360" y="433"
+        text-anchor="middle"
+        font-size="8"
+        letter-spacing="3"
+        fill="#c9bc95">EDIÇÃO ÚNICA</text>
+
+  <text x="360" y="462"
+        text-anchor="middle"
+        font-family="DejaVu Serif"
+        font-size="26"
+        fill="url(#bronze)">01 / 01</text>
+
+  <!-- Verification -->
+
+  <g transform="translate(624 420)">
+    {{QR_CODE}}
+  </g>
+
+  <text x="648" y="479"
+        text-anchor="middle"
+        font-size="5.5"
+        letter-spacing="0.3"
+        fill="#c9bc95">VERIFICAR AUTENTICIDADE</text>
+
+  <text x="360" y="479"
+        text-anchor="middle"
+        font-size="7"
+        letter-spacing="1.2"
+        fill="#b5a784">A HURTIP É DO POVO. DE PESSOAS, PARA PESSOAS.</text>
+
+</svg>

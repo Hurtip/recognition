@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="297mm"
+     height="210mm"
+     viewBox="0 0 720 510"
+     font-family="DejaVu Sans">
+
+  <title>Hurtip Gênese - O primeiro capítulo</title>
+
+  <defs>
+    <radialGradient id="background"
+                    cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#29342c"/>
+      <stop offset="100%" stop-color="#0b110e"/>
+    </radialGradient>
+
+    <linearGradient id="bronze"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a18b60"/>
+      <stop offset="35%" stop-color="#f5e9c7"/>
+      <stop offset="65%" stop-color="#b9a77b"/>
+      <stop offset="100%" stop-color="#e2d3ae"/>
+    </linearGradient>
+
+    <pattern id="grid"
+             width="18" height="18"
+             patternUnits="userSpaceOnUse">
+      <path d="M18 0H0V18"
+            fill="none"
+            stroke="#b7ad8b"
+            stroke-opacity="0.055"
+            stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+
+  <rect width="720" height="510"
+        fill="url(#background)"/>
+
+  <rect x="17" y="17"
+        width="686" height="476"
+        fill="url(#grid)"
+        stroke="#857858"/>
+
+  <rect x="24" y="24"
+        width="672" height="462"
+        fill="none"
+        stroke="#857858"
+        stroke-opacity="0.35"/>
+
+  <g fill="none" stroke="#c6b68c">
+    <path d="M17 62V17H62
+             M658 17H703V62
+             M17 448V493H62
+             M658 493H703V448"
+          stroke-width="1.4"/>
+
+    <path d="M30 48V30H48
+             M672 30H690V48
+             M30 462V480H48
+             M672 480H690V462"
+          stroke-width="0.6"/>
+  </g>
+
+  <!-- Geometric watermark -->
+
+  <g transform="translate(360 235)"
+     fill="none"
+     stroke="#b7a77d"
+     opacity="0.07"
+     stroke-width="0.6">
+
+    <circle r="72"/>
+    <circle r="105"/>
+    <circle r="138"/>
+    <circle r="171"/>
+    <circle r="204"/>
+
+    <path d="M-300 0H300
+             M0 -204V204
+             M-144 -144L144 144
+             M-144 144L144 -144"/>
+
+    <path d="M0 -204L204 0L0 204L-204 0Z"/>
+  </g>
+
+  <!-- Header -->
+
+  <text x="360" y="49"
+        text-anchor="middle"
+        font-size="12"
+        letter-spacing="9"
+        fill="#d7c9a3">HURTIP</text>
+
+  <text x="360" y="96"
+        text-anchor="middle"
+        font-family="DejaVu Serif"
+        font-size="30"
+        fill="url(#bronze)">O primeiro capítulo</text>
+
+  <text x="360" y="119"
+        text-anchor="middle"
+        font-size="9"
+        letter-spacing="3"
+        fill="#c9bc95">GÊNESE · REGISTRO HISTÓRICO</text>
+
+  <path d="M180 136H540"
+        stroke="#857858"
+        stroke-width="0.7"/>
+
+  <!-- Personal tribute -->
+
+  <g font-size="12.5" fill="#e0e0d5">
+
+    <text x="55" y="166">{{NAME}}, sua contribuição foi além da implementação de funções matemáticas.</text>
+
+    <text x="55" y="186">Seu conhecimento, seus questionamentos e sua atenção aos detalhes</text>
+
+    <text x="55" y="206">trouxeram novas perspectivas para o desenvolvimento da Hurtip.</text>
+
+    <text x="55" y="239">Reconhecemos não apenas o código que você escreveu, mas também</text>
+
+    <text x="55" y="259">sua iniciativa, seu pensamento crítico e sua disposição para construir</text>
+
+    <text x="55" y="279">algo coletivamente.</text>
+
+  </g>
+
+  <!-- Mathematical composition -->
+
+  <g transform="translate(140 333)"
+     stroke="#c9bc95"
+     fill="none"
+     opacity="0.65">
+
+    <path d="M-65 0H65M0 -32V32"
+          stroke-width="0.6"/>
+
+    <path d="M-62 0
+             C-51.67 12.57 -41.33 24 -31 24
+             S-10.33 12.57 0 0
+             S20.67 -24 31 -24
+             S51.67 -12.57 62 0"
+          stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(360 333)">
+    <circle r="30"
+            fill="none"
+            stroke="#786d50"/>
+
+    <text y="12"
+          text-anchor="middle"
+          font-family="DejaVu Serif"
+          font-size="40"
+          fill="url(#bronze)">φ</text>
+  </g>
+
+  <g transform="translate(580 333)"
+     fill="none"
+     stroke="#c9bc95"
+     opacity="0.65">
+
+    <circle r="30"/>
+
+    <path d="M-38 0H38
+             M0 -38V38
+             M0 0L24 -18V0Z"/>
+
+    <path d="M12 0A12 12 0 0 0 9.6 -7.2"/>
+  </g>
+
+  <g font-size="8"
+     letter-spacing="1"
+     fill="#c9bc95"
+     text-anchor="middle">
+
+    <text x="140" y="382">TRIGONOMETRIA</text>
+    <text x="360" y="382">PROPORÇÃO ÁUREA</text>
+    <text x="580" y="382">GEOMETRIA</text>
+  </g>
+
+  <!-- Historical evidence -->
+
+  <path d="M48 400H672"
+        stroke="#857858"
+        stroke-width="0.7"/>
+
+  <text x="48" y="418"
+        font-size="8"
+        letter-spacing="2"
+        fill="#c9bc95">PRIMEIRA CONTRIBUIÇÃO</text>
+
+  <text x="48" y="435"
+        font-size="12"
+        font-weight="bold"
+        fill="#e4d8ae">Hurtip/Hurtip · Pull Request #8</text>
+
+  <text x="48" y="449"
+        font-size="9"
+        fill="#c9bc95">22/11/2026 — Apresentação da contribuição</text>
+
+  <text x="48" y="462"
+        font-size="9"
+        fill="#c9bc95">02/12/2026 — Integração oficial</text>
+
+  <text x="360" y="418"
+        font-size="8"
+        letter-spacing="1"
+        fill="#c9bc95">REGISTRO OFICIAL</text>
+
+  <text x="360" y="435"
+        font-size="10"
+        fill="#e4d8ae">{{RECOGNITION_ID}}</text>
+
+  <text x="360" y="449"
+        font-size="8"
+        fill="#c9bc95">Emissão: {{ISSUED_AT}}</text>
+
+  <text x="360" y="462"
+        font-size="8"
+        fill="#c9bc95">Responsável: {{APPROVED_BY}}</text>
+
+  <!-- Verification -->
+
+  <g transform="translate(622 411)">
+    {{QR_CODE}}
+  </g>
+
+  <text x="647" y="472"
+        text-anchor="middle"
+        font-size="5.5"
+        letter-spacing="0.3"
+        fill="#c9bc95">VERIFICAR AUTENTICIDADE</text>
+
+  <text x="360" y="479"
+        text-anchor="middle"
+        font-size="7"
+        letter-spacing="1.2"
+        fill="#b5a784">A HURTIP É DO POVO. DE PESSOAS, PARA PESSOAS.</text>
+
+</svg>

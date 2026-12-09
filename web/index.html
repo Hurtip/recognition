@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="Verificação oficial dos reconhecimentos Hurtip.">
+
+    <title>Hurtip Recognition</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/verification.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="brand">
+            <span class="brand-name">HURTIP</span>
+            <span class="brand-subtitle">RECOGNITION</span>
+        </div>
+
+        <a href="https://github.com/Hurtip/recognition"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub
+        </a>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <span class="eyebrow">REGISTRO PÚBLICO</span>
+
+            <h1>Reconhecimento que pode ser verificado.</h1>
+
+            <p>
+                Consulte a autenticidade e a integridade dos
+                reconhecimentos concedidos pela Hurtip.
+            </p>
+        </section>
+
+        <section class="panel">
+            <span class="eyebrow">01 / IDENTIFICAÇÃO</span>
+
+            <h2>Consultar reconhecimento</h2>
+
+            <p>
+                Informe o identificador presente no documento.
+            </p>
+
+            <form id="recognition-form">
+                <label for="recognition-id">
+                    Identificador
+                </label>
+
+                <div class="input-group">
+                    <input
+                        id="recognition-id"
+                        type="text"
+                        placeholder="HTP-GEN-0001"
+                        maxlength="54"
+                        autocomplete="off"
+                        spellcheck="false"
+                        required
+                    >
+
+                    <button type="submit">
+                        Consultar
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="panel">
+            <span class="eyebrow">02 / INTEGRIDADE</span>
+
+            <h2>Verificar documento</h2>
+
+            <p>
+                Selecione um documento para comparar sua
+                impressão digital com os registros oficiais.
+            </p>
+
+            <label id="drop-zone" class="drop-zone">
+                <svg width="42" height="42"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.3"
+                     aria-hidden="true">
+                    <path d="M12 16V3M7 8l5-5 5 5"/>
+                    <path d="M4 16v4h16v-4"/>
+                </svg>
+
+                <strong>Selecione ou arraste seu documento</strong>
+
+                <span>PDF ou PNG · Até 25 MB</span>
+
+                <input
+                    id="document-input"
+                    type="file"
+                    accept=".pdf,.png"
+                >
+            </label>
+
+            <div class="privacy">
+                Processamento local e privado.
+                Seu documento não é enviado a um servidor.
+            </div>
+        </section>
+
+        <section id="result"
+                 class="panel result"
+                 aria-live="polite"
+                 tabindex="-1"
+                 hidden>
+        </section>
+
+        <section class="technical">
+            <span>SHA-256</span>
+            <span>OPEN SOURCE</span>
+            <span>PUBLIC REGISTRY</span>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>A Hurtip é do povo. De pessoas, para pessoas.</p>
+
+        <a href="https://github.com/Hurtip/recognition">
+            Código-fonte e registros públicos
+        </a>
+    </footer>
+</body>
+</html>
