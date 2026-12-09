@@ -1,4 +1,43 @@
 {
   "schema_version": 1,
-  "recognitions": []
+  "recognitions": [
+    {
+      "recognition_id": "HTP-GEN-0001",
+      "model": "genesis",
+      "name": "J9§o",
+      "github_username": "J9OOOO",
+      "github_user_id": 320764518,
+      "issued_at": "2026-12-08",
+      "approved_by": "João Vitor",
+      "evidence": [
+        "https://github.com/Hurtip/Hurtip/pull/8"
+      ],
+      "status": "active",
+      "integrity": {
+        "algorithm": "sha256",
+        "files": {
+          "HTP-GEN-0001.pdf": {
+            "sha256": "f0a54779d3316c2fce9e24205ca1ddb2d21728a29cafa41e7454be3edce6834f",
+            "size_bytes": 94453
+          },
+          "back.pdf": {
+            "sha256": "d970efa2f8837af3cc61ed24cfde47d519aeb72fc07eb96442794687aee0aef5",
+            "size_bytes": 48730
+          },
+          "back.png": {
+            "sha256": "54838a0942ae9d65d7b732ad36d8b97c5a72f60d5d4cc4a9f57422fca5457386",
+            "size_bytes": 1071850
+          },
+          "front.pdf": {
+            "sha256": "118c404eb11d11a81381f4140ada2be76b812c2730aef09eecf9ac53c38659ac",
+            "size_bytes": 49127
+          },
+          "front.png": {
+            "sha256": "53b704867ee28905f8a47c79ebaff513fd23bf2dc3482c2b095126f04162ad37",
+            "size_bytes": 994923
+          }
+        }
+      }
+    }
+  ]
 }
