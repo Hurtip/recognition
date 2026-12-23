@@ -9,7 +9,7 @@ jsonschema-specifications==2025.9.1
 pillow==13.0.0
 pycparser==3.12
 pypdf==7.3.1
-qrcode==8.2
+qrcode==8.3.1
 referencing==0.37.0
 rpds-py==2026.9.1
 tinycss2==1.5.1
